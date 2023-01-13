@@ -8,6 +8,6 @@ Installation Guide
 * [3.) Wabbajack Installation](https://github.com/McTiddies4Lunch/LostRunes/wiki/Wabbajack-Installation)
 * [4.) Final Steps](https://github.com/McTiddies4Lunch/LostRunes/wiki/Post-Wabbajack-Installation-&-MO2-Setup)
 
-**Gameplay Guides**
+Gameplay Guides
 ***
 * [Player Homes](https://github.com/McTiddies4Lunch/LostRunes/wiki/Player-Homes)
