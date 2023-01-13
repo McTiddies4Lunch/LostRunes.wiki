@@ -1,6 +1,7 @@
 **Spoiler Warning**
 Potential spoilers for gameplay and quests below.
 
+***
 
 **[Wyrmstooth](https://www.nexusmods.com/skyrimspecialedition/mods/45565)**
 
@@ -14,6 +15,7 @@ Features:
 
 Wyrmstooth adds a new quest that takes the Dragonborn to the island of Wyrmstooth situated north of Solitude across the Sea of Ghosts. Battle across new landscapes and through new dungeons in this expansion-sized mod. The task may seem simple enough: slay a dragon that's stirring up trouble. But things never quite go that easily...
 
+***
 
 **[The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)**
 
@@ -42,6 +44,7 @@ Epic, sweeping, cinematic music.
 
 The Forgotten City is the first mod in history to win a national Writers' Guild award with its script. It is a critically acclaimed expansion mod offering a unique 6 - 8 hour experience: a murder mystery investigation set in an ancient underground city. You'll need to solve it using your wits, and the ability to travel through time. It has a dark, non-linear story in which you'll interrogate suspects, explore the city and its many secrets, and navigate challenging moral dilemmas. It features multiple endings, an original orchestral score, and professionally voiced dialogue.
 
+***
 
 **[Warden of the Coast](https://www.nexusmods.com/skyrimspecialedition/mods/79828)**
 
@@ -60,6 +63,7 @@ Features:
 
 Warden of the Coast is a fully-voiced DLC-sized adventure heavily inspired by the game mechanics of Mass Effect and Dragon Age. Travel to an isolated island, earn the loyalty of your 9 companions, stop a daedric lord from returning to power, and close shut the jaws of Oblivion once more!
 
+***
 
 **[College of Winterhold - Quest Expansion](https://www.nexusmods.com/skyrimspecialedition/mods/66666)**
 
@@ -74,6 +78,7 @@ Features:
 
 Tired of the College of Winterhold not actually teaching you any magic? Tired of jumping into Saarthal after your very first lesson? This mod provides 7 new starter magic lessons/quests to make your College of Winterhold feel like an actual school of magic.
 
+***
 
 **[The Paarthurnax Dilemma](https://www.nexusmods.com/skyrimspecialedition/mods/365)**
 
