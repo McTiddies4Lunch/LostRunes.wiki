@@ -41,3 +41,14 @@ Just south of Riften, down the hill from the Shadow Stone (see images). The home
 
 How to open the secret armory room:
 There are 3 small pressure plates behind the archery target in the armory. Hit the one that is farthest to the right. Arrows, bolts, and some spells (flames, sparks, etc.) can trigger the pressure plate. View the images section for a visual tutorial. Inside the room is a pull chain so you can close it without having to mess with the pressure plate again.
+
+
+
+***
+
+
+
+**[Abandonded Castle](https://www.nexusmods.com/skyrimspecialedition/mods/45565)**
+
+_**Wyrmstooth**_
+Purchase an abandoned imperial fort from Lurius Liore, make it your own, hire new staff, and defend it from unwanted visitors.
