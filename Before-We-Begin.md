@@ -9,21 +9,21 @@
 
 **Pre-Installation Checklist**
 
-90GB of free space
+* 90GB of free space
 
-A Nexus Account
+* A Nexus Account
 
-A FRESH GLOBAL STEAM installation (Any Non Steam versions are not compatible) of Skyrim Anniversary Edition
+* A FRESH GLOBAL STEAM installation (Any Non Steam versions are not compatible) of Skyrim Anniversary Edition
 
-[WinRar](https://www.win-rar.com/start.html?&L=0)
+* [WinRar](https://www.win-rar.com/start.html?&L=0)
 
-Nexus Premium is a BIG SUGGESTION
+* Nexus Premium is a HUGE SUGGESTION
 
-The [Wabbajack Launcher](https://www.wabbajack.org/)
+* The [Wabbajack Launcher](https://www.wabbajack.org/)
 
 Why does it Need to be Steam Global?: This is due to Wabbajack functionality/how I have set up the way Wabbajack downloads the mod pack.
 
-Your Steam Library in a Non-protected directory (I do the surface of my drive)
+* Your Steam Library in a Non-protected directory (I do the surface of my drive)
 
 Protected libraries are Program Files, Your Desktop, Etc.([Tutorial Here](https://www.howtogeek.com/257472/how-to-painlessly-move-your-steam-library-to-another-folder-or-hard-drive/))
 
