@@ -1,3 +1,6 @@
+
+***
+
 [HOME](https://github.com/McTiddies4Lunch/LostRunes/wiki)
 * [FAQ](https://github.com/McTiddies4Lunch/LostRunes/wiki/FAQ)
 
