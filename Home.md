@@ -1,4 +1,4 @@
-**Welcome to the LostRunes wiki!**
+**Welcome to the Lost Runes wiki!**
 
 ![](https://i.gyazo.com/0ece73aaa028e9bf6cca1cb597cb216a.jpg)
 
