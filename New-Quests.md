@@ -1,5 +1,5 @@
 **Spoiler Warning**
-Potential spoilers for gameplay and quests below.
+**Potential spoilers for gameplay and quests below.**
 
 ***
 
