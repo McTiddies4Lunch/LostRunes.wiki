@@ -5,7 +5,7 @@
 _**Important Links**_
 * [Discord Link](https://discord.gg/zuNrZWyQYt)
 * [Youtube Link](https://www.youtube.com/channel/UC73osm4mI8g2krbvH33yC-Q)
-* [Patreon Link](patreon.com/user?u=65852394)
+* [Patron Link](https://patreon.com/user?u=65852394&utm_medium=clipboard_copy&utm_source=copyLink&utm_campaign=creatorshare_creator&utm_content=join_link)
 
 Modpack Summary
 
