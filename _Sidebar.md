@@ -11,3 +11,4 @@ Installation Guide
 Gameplay Guides
 ***
 * [Player Homes](https://github.com/McTiddies4Lunch/LostRunes/wiki/Player-Homes)
+* [Fast Travel](https://github.com/McTiddies4Lunch/LostRunes/wiki/Fast-Travel)
