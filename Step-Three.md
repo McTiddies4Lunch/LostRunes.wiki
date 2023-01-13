@@ -1,0 +1,12 @@
+**Wabbajack Installation**
+
+Go to the home screen and go to browse modlists
+
+
+Set your search filter settings to Skyrim Special Edition
+
+When you find Lost Runes, click the download button (bottom icon)
+
+For installation location, make a folder on the surface of your primary drive called “Lost Runes” and then set it as your installation location. The Download location will automatically populate.
+
+Press the play button to start the installation
