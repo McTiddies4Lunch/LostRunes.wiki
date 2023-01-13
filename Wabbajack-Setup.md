@@ -10,3 +10,5 @@ Go into the numbered folder and find the Wabbajack.exe in there to launch the pr
 Go to the Cogwheel at the top right of the program
 
 Login to your Nexus account through there. For this mod pack all the other websites are optional
+
+_**[Next Step](https://github.com/McTiddies4Lunch/LostRunes/wiki/Wabbajack-Installation)**_
