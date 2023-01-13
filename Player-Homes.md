@@ -1,0 +1,43 @@
+**[Sky Haven Temple](https://www.nexusmods.com/skyrimspecialedition/mods/9880)**
+
+This is a full visual overhaul of the interior of Skyhaven temple. On top of changing what was there in vanilla, it also adds two new rooms, A players quarters and a library with lots of bookshelves, storage areas, and unique displays. The player home is also quite cool in that it comes equip with a fully functional unique armor display and weapon display for Dragonbane
+and Oathblade.
+ 
+The changes to the temple are also respectful to the lore of the area as well. For example, when you first get there it will look wildly grown over with foliage, be full of old boxes, and look pretty shitty, relatively speaking. Once you progress a bit in the story line, the new additions will be added as they were in the vanilla game, and the doors to the new rooms will be unlocked as well.
+
+
+
+***
+
+
+
+**[Ashfall](https://www.nexusmods.com/skyrimspecialedition/mods/80638)**
+
+Ashfall is a Build Your Own Home style player home that comes with custom storages, displays for items weapons and armor. A complete crafting area, mannequins, all Doomstones and Shrines and a teleport spell.
+
+
+
+***
+
+
+
+**[Crypt of the Old Guard](https://www.nexusmods.com/skyrimspecialedition/mods/11011)**
+
+Backstory:
+Once a crypt for the original Dawnguard, now turned into a vampire lair.
+
+Features:
+Vampire Cattle for feeding: killing one will spawn another, up to 6 total
+New Blood Transmuter station that allows you to craft blood potions
+Toggle lights on and off
+Toggle an additional room to serve as follower quarters: alter layout by toggling between beds, coffins, or benches
+Unique smelter
+Craft vampire armor, basic steel crossbows, and steel bolts at the forge
+Custom and vanilla storage containers to suit your preference
+4 mannequins, 2 weapon plaques, 2 dagger display cases, 3 bookcases, and a single bookshelf  
+
+Location:
+Just south of Riften, down the hill from the Shadow Stone (see images). The home will appear on your map when you install the mod, but you'll have to discover it to be able to fast travel there.
+
+How to open the secret armory room:
+There are 3 small pressure plates behind the archery target in the armory. Hit the one that is farthest to the right. Arrows, bolts, and some spells (flames, sparks, etc.) can trigger the pressure plate. View the images section for a visual tutorial. Inside the room is a pull chain so you can close it without having to mess with the pressure plate again.
