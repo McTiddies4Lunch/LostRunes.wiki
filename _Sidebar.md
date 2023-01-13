@@ -10,4 +10,4 @@ Installation Guide
 
 **Gameplay Guides**
 ***
-* Placeholder
+* [Player Homes](https://github.com/McTiddies4Lunch/LostRunes/wiki/Player-Homes)
