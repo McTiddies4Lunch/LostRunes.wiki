@@ -51,4 +51,5 @@ There are 3 small pressure plates behind the archery target in the armory. Hit t
 **[Abandonded Castle](https://www.nexusmods.com/skyrimspecialedition/mods/45565)**
 
 _**Wyrmstooth**_
+
 Purchase an abandoned imperial fort from Lurius Liore, make it your own, hire new staff, and defend it from unwanted visitors.
