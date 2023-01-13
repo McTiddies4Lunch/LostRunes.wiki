@@ -1,4 +1,4 @@
-**Spoiler Warning**
+**Spoiler Warning:**
 **Potential spoilers for gameplay and quests below.**
 
 ***
