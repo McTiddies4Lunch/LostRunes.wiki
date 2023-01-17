@@ -3,7 +3,7 @@
 Download Wabbajack from [here](https://www.wabbajack.org/)
 
 
-Make a folder in a place of your choice, then drag the wabbajack installer inside. Then run the installer and let the files populate. Folder should look like this after image 
+Make a folder in a place of your choice, then drag the wabbajack installer inside. Then run the installer and let the files populate.
 
 Go into the numbered folder and find the Wabbajack.exe in there to launch the program
 
