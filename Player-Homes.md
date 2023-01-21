@@ -53,3 +53,20 @@ There are 3 small pressure plates behind the archery target in the armory. Hit t
 _**Wyrmstooth**_
 
 Purchase an abandoned imperial fort from Lurius Liore, make it your own, hire new staff, and defend it from unwanted visitors.
+
+
+
+***
+
+
+
+
+**[Hunters Cabin](https://www.nexusmods.com/skyrimspecialedition/mods/1783)**
+
+The Hunter's Cabin of Riverwood is a lore friendly, free player home that's available to all players, almost as soon as you start the game. The perfect mod for those who want a beautiful, simple yet functional house from the very beginning, without feeling that you're ruining, or going against the lore.
+
+This is NOT the ultimate player house, for the simple reason that it's not supposed to be.
+
+How do I get it?
+
+Simple, just look on the front porch for a note from the owner.  It will direct you to Embershard Mine (the first "Mine" icon that appears on your compass when you escape from Helgen). Once inside the mine, fight your way to the treasure room (you can't miss it), there you will find a key named "Hunter's Cabin Key" and a Bandit Report (if your interested in the background story). Finish the dungeon and exit through the rear entrance, once outside just continue towards Riverwood.
