@@ -31,4 +31,4 @@ The Hearthfire destinations are available when you buy the property.
 To acquire the Paraglider, exit Falkreath's East Gate and head towards the crossroads. You will be greeted by a man named Fred.
 To use the Paraglider, press the activate key while falling.﻿
 
--While technically not fast travel, it is a very fast way to get around and is great for exploring, especially when paired with the Tarhiel's Gale spell which allows you to get up in the air from wherever you are every 10 minutes.
+-While technically not fast travel, it is a very fast way to get around and is great for exploring, especially when paired with the Tarhiel's Gale spell which allows you to get up in the air from wherever you are every 5 minutes.
