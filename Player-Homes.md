@@ -70,3 +70,14 @@ This is NOT the ultimate player house, for the simple reason that it's not suppo
 How do I get it?
 
 Simple, just look on the front porch for a note from the owner.  It will direct you to Embershard Mine (the first "Mine" icon that appears on your compass when you escape from Helgen). Once inside the mine, fight your way to the treasure room (you can't miss it), there you will find a key named "Hunter's Cabin Key" and a Bandit Report (if your interested in the background story). Finish the dungeon and exit through the rear entrance, once outside just continue towards Riverwood.
+
+
+
+***
+
+
+
+
+[The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)
+
+In the Forgotten City questline you will be given access to a small player home during your stay, if you achieve a certain ending you will be allowed to keep it.
