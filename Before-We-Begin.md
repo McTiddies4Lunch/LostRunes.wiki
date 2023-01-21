@@ -31,9 +31,9 @@ Protected libraries are Program Files, Your Desktop, Etc.([Tutorial Here](https:
 
 **Starting Off…**
 
-Install Skyrim SE. After it's installed, run it once then close the launcher after your settings have been detected. You may also take this time to quickly change your resolution to what you prefer for Skyrim.
+Install Skyrim SE. After it's installed, run it once, get to the main menu and install all CC content. Once done close the game.
 
-Make sure old installations are completely deleted and reinstalled, especially if they have been previously modded
+Make sure old installations are completely deleted and reinstalled, **especially if they have been previously modded**
 
 Make sure any pre-existing ini’s are deleted so they game can build them again post installation. These can be found in Documents > My Games > Skyrim Special Edition most commonly
 
