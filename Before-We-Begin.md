@@ -9,9 +9,11 @@
 
 **Pre-Installation Checklist**
 
-* 90GB of free space
+* 120GB of free space
 
 * A Nexus Account
+
+* Anniversary Edition Upgrade
 
 * A FRESH GLOBAL STEAM installation (Any Non Steam versions are not compatible) of Skyrim Anniversary Edition
 
