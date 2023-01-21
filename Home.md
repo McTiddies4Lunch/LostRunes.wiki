@@ -1,6 +1,6 @@
 **Welcome to the Lost Runes wiki!**
 
-![](https://i.gyazo.com/0ece73aaa028e9bf6cca1cb597cb216a.jpg)
+![](https://i.gyazo.com/0826c66b57cbf0a6589e04418b33ae09.jpg)
 
 _**Important Links**_
 * [Discord Link](https://discord.gg/zuNrZWyQYt)
