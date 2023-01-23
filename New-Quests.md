@@ -93,3 +93,11 @@ Should you decide to spare his life, return to Delphine or Esbern and explain it
 Should you choose to go through with slaying him, he will not be alone. Paarthurnax told you he was going to try and teach others the Way of the Voice, and he'll have his first group of students listening intently. Or, well, whatever dragons do when they're perched on rocks looking at each other.
 
 Are you a ruthless savage like your Blade companions, or will you show compassion and forgiveness the Blades don't appear to be capable of anymore? Make your choice, Dragonborn!
+
+***
+
+**[Vigilant](https://www.nexusmods.com/skyrimspecialedition/mods/11849)**
+
+An amazing quest mod made by Vicn, requiring the player to join the Vigilants of Stendarr and help them keep Skyrim safe from the influence of malevolent forces... And then a certain Daedric Prince takes a very personal interest in the newest member of the Vigilants.
+
+_**IF THIS IS YOUR FIRST PLAYTHROUGH OF THE MOD, DO NOT LISTEN TO ORLANDO. DO NOT DO WHAT HE WANTS AT ANY POINT. IGNORE HIM. DON'T EVEN TALK TO TO HIM IF YOU KNOW YOU HAVE NO SELF-CONTROL AND ABSOLUTELY MUST DO WHATEVER AN NPC TELLS YOU TO DO. YOU'LL REGRET IT.**_
