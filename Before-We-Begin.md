@@ -15,6 +15,8 @@
 
 * Anniversary Edition Upgrade
 
+Why does it Need to be Anniversary Edition?: Because the modpack was made with all cc content from AE 1.6.640
+
 * A FRESH GLOBAL STEAM installation (Any Non Steam versions are not compatible) of Skyrim Anniversary Edition
 
 * [WinRar](https://www.win-rar.com/start.html?&L=0) or [7-Zip](https://www.7-zip.org/download.html)
