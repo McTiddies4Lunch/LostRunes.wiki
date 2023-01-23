@@ -17,7 +17,7 @@
 
 * A FRESH GLOBAL STEAM installation (Any Non Steam versions are not compatible) of Skyrim Anniversary Edition
 
-* [WinRar](https://www.win-rar.com/start.html?&L=0)
+* [WinRar](https://www.win-rar.com/start.html?&L=0) or [7-Zip](https://www.7-zip.org/download.html)
 
 * Nexus Premium is a HUGE SUGGESTION
 
