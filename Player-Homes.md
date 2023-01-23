@@ -100,8 +100,6 @@ _**Features**_
 
 * Dwarven Spider pet that roams around
 
-* Designed for Lux, directly compatible with Northern Roads
-
 * All crafting furniture
 
 _**Location**_
