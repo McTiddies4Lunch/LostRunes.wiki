@@ -78,6 +78,31 @@ Simple, just look on the front porch for a note from the owner.  It will direct 
 
 
 
-[The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)
+**[The Forgotten City](https://www.nexusmods.com/skyrimspecialedition/mods/1179)**
 
 In the Forgotten City questline you will be given access to a small player home during your stay, if you achieve a certain ending you will be allowed to keep it.
+
+
+
+***
+
+
+
+
+**[Initium - Mechanical Underground Home](https://www.nexusmods.com/skyrimspecialedition/mods/83290)**
+
+The result of an architect and dwemer scholar collaborating to make a home that integrated dwemer engineering taken from the city of Markarth.
+This marvel has been abandoned for some time, and it's waiting for its new owner.
+
+
+_**Features**_
+* A medium sized player home, with kitchen, bath, living room, enchanting/alchemy room and smelting
+
+* Dwarven Spider pet that roams around
+
+* Designed for Lux, directly compatible with Northern Roads
+
+* All crafting furniture
+
+_**Location**_
+Just outside Markarth, right by the Salvius Farm
