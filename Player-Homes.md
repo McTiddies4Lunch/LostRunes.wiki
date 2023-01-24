@@ -105,3 +105,27 @@ _**Features**_
 _**Location**_
 
 Just outside Markarth, right by the Salvius Farm
+
+
+
+***
+
+
+
+
+**[Vjarkell Castle](https://www.nexusmods.com/skyrimspecialedition/mods/23097?tab=description)**
+
+Castle Features:
+* Combination of the awesome Dawnguard HQ & Ancient Falmer architecture
+* Including a quest expanding on the backstory of the castle and unlocking a merchant
+* Fully furnished and functional player house, thought out & detailed
+* Situated in one of the most scenic areas in any Elder Scrolls game to date: The Forgotten Vale
+* Satisfies all your crafting, cooking, sleeping, drinking, storing, collecting, worshiping & bathing needs
+* Safe storage (no re-spawning containers)
+* Ancient Falmer Treasury including a real Snow Elf merchant from times long forgotten
+* Including backstory and easter eggs
+* As lore respecting as possible
+* Infrastructure: Teleporting spells and discover-able map markers
+* NavMesh: The entire structure including dungeons has been NavMeshed. Your followers follow you everywhere.
+
+Enter Vjarkell Castle! Due to an unfortunate series of events this castle has lost its rightful owner and has fallen into the hands of evil. It is up to the dragonborn to slay the evil that shadows over Vjarkell Castle and claim the castle for him or herself. You can find the castle in the 'Forgotten Vale' which you unlock during the Dawnguard quest-line.
