@@ -129,3 +129,22 @@ Castle Features:
 * NavMesh: The entire structure including dungeons has been NavMeshed. Your followers follow you everywhere.
 
 Enter Vjarkell Castle! Due to an unfortunate series of events this castle has lost its rightful owner and has fallen into the hands of evil. It is up to the dragonborn to slay the evil that shadows over Vjarkell Castle and claim the castle for him or herself. You can find the castle in the 'Forgotten Vale' which you unlock during the Dawnguard quest-line.
+
+
+
+***
+
+
+
+
+**[Skaal You Need](https://www.nexusmods.com/skyrimspecialedition/mods/41475?tab=description)**
+
+Buy the house from Hannah in the Skaal village Greathall for 7 000 gold. She is VERY persistent until you buy it >:)
+You can find the follower, Wynter, at the same location, she will follow you immediately, regardless of you progression with the Dragonborn DLC. 
+Same with the house, you don't need anything special.
+
+If Hannah doesn't talk to you, just quicksave and quickload in the Greathall and she should wake up from her coma.
+
+Inside the house you will find a book: Skaal Recipes.
+Having the book in your inventory when smithing will allow you to craft the Skaal armour and the horker tusk bow.
+So reading the book does nothing. Without the book you won't see the crafting recipes, they show up at the forge when you have the book with you, this is to prevent unnecessary clutter in the smithing menus when you have many mods adding recipes.
