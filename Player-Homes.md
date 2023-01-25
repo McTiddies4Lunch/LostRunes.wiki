@@ -148,3 +148,23 @@ If Hannah doesn't talk to you, just quicksave and quickload in the Greathall and
 Inside the house you will find a book: Skaal Recipes.
 Having the book in your inventory when smithing will allow you to craft the Skaal armour and the horker tusk bow.
 So reading the book does nothing. Without the book you won't see the crafting recipes, they show up at the forge when you have the book with you, this is to prevent unnecessary clutter in the smithing menus when you have many mods adding recipes.
+
+
+
+***
+
+
+
+**[KxK Apocrypha Home](https://www.nexusmods.com/skyrimspecialedition/mods/23018?tab=description)**
+
+
+Special features : 
+-Trade dragonSoul to perk (6 souls for 1 perk) with Hermaeus Mora
+-Inifinite plant respawn (should be limited in near future or not!, depend of what you prefer) 
+-Mannequin
+-Special daedric weaponrack
+-Alchemy bench automatically adds/removes ingredients from/to your inventory
+
+IMPORTANT : The book is automatically added to your inventory when you kill Miraak or if he is already dead. It is a reward from the main quest DLC dragonborn! 
+
+It's a house in your pocket! Access your house everywhere, just read the book "black book - manor". 
